@@ -1,0 +1,14 @@
+C:\Users\Usuário\Desktop\Segundo semestre\DESENVOLVIMENTO BACK-END\Nova pasta\bin\Debug\net10.0\Nova pasta.exe
+C:\Users\Usuário\Desktop\Segundo semestre\DESENVOLVIMENTO BACK-END\Nova pasta\bin\Debug\net10.0\Nova pasta.deps.json
+C:\Users\Usuário\Desktop\Segundo semestre\DESENVOLVIMENTO BACK-END\Nova pasta\bin\Debug\net10.0\Nova pasta.runtimeconfig.json
+C:\Users\Usuário\Desktop\Segundo semestre\DESENVOLVIMENTO BACK-END\Nova pasta\bin\Debug\net10.0\Nova pasta.dll
+C:\Users\Usuário\Desktop\Segundo semestre\DESENVOLVIMENTO BACK-END\Nova pasta\bin\Debug\net10.0\Nova pasta.pdb
+C:\Users\Usuário\Desktop\Segundo semestre\DESENVOLVIMENTO BACK-END\Nova pasta\obj\Debug\net10.0\Nova pasta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuário\Desktop\Segundo semestre\DESENVOLVIMENTO BACK-END\Nova pasta\obj\Debug\net10.0\Nova pasta.AssemblyInfoInputs.cache
+C:\Users\Usuário\Desktop\Segundo semestre\DESENVOLVIMENTO BACK-END\Nova pasta\obj\Debug\net10.0\Nova pasta.AssemblyInfo.cs
+C:\Users\Usuário\Desktop\Segundo semestre\DESENVOLVIMENTO BACK-END\Nova pasta\obj\Debug\net10.0\Nova pasta.csproj.CoreCompileInputs.cache
+C:\Users\Usuário\Desktop\Segundo semestre\DESENVOLVIMENTO BACK-END\Nova pasta\obj\Debug\net10.0\Nova pasta.dll
+C:\Users\Usuário\Desktop\Segundo semestre\DESENVOLVIMENTO BACK-END\Nova pasta\obj\Debug\net10.0\refint\Nova pasta.dll
+C:\Users\Usuário\Desktop\Segundo semestre\DESENVOLVIMENTO BACK-END\Nova pasta\obj\Debug\net10.0\Nova pasta.pdb
+C:\Users\Usuário\Desktop\Segundo semestre\DESENVOLVIMENTO BACK-END\Nova pasta\obj\Debug\net10.0\Nova pasta.genruntimeconfig.cache
+C:\Users\Usuário\Desktop\Segundo semestre\DESENVOLVIMENTO BACK-END\Nova pasta\obj\Debug\net10.0\ref\Nova pasta.dll
